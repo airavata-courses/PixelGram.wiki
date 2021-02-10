@@ -14,16 +14,15 @@ Having access to a camera 24/7 has its benefits. Everything can be captured. The
 The UI mockups of PixelGram show the design and basic functionalities of the application. The mockups help you know
 what all users can do and how they are redirected from one screen to the other. The different options a user can explore are
 uploading photos, downloading and sharing the images and filtering based on tags, etc.
-Below is the link for the Adobe XD package which you can import and test to understand the control flow.
-[Adobe XD](https://github.com/airavata-courses/PixelGram/blob/main/UX%20design%20prototype/UX%20design%20Prototype.xd)
+here is the Adobe XD [Package](https://github.com/airavata-courses/PixelGram/blob/main/UX%20design%20prototype/UX%20design%20Prototype.xd) which you can import and test to understand the control flow.
 
-! [Home page](https://github.com/airavata-courses/PixelGram/blob/main/UX%20design%20prototype/Design%20sketches/SignIn_Page.jpg)
+![Home page](https://github.com/airavata-courses/PixelGram/blob/main/UX%20design%20prototype/Design%20sketches/SignIn_Page.jpg)
 the user will be having multiple options to log in, either with the PixelGram creds or a 3rd party login method like Google/ IU/ GitHub
-! [Home page](https://github.com/airavata-courses/PixelGram/blob/main/UX%20design%20prototype/Design%20sketches/Home_page.jpg)
+![Home page](https://github.com/airavata-courses/PixelGram/blob/main/UX%20design%20prototype/Design%20sketches/Home_page.jpg)
 
-! [Home page](https://github.com/airavata-courses/PixelGram/blob/main/UX%20design%20prototype/Design%20sketches/Menu_bar.jpg)
-! [Home page](https://github.com/airavata-courses/PixelGram/blob/main/UX%20design%20prototype/Design%20sketches/Share-screen.jpg)
-! [Home page](https://github.com/airavata-courses/PixelGram/blob/main/UX%20design%20prototype/Design%20sketches/photo_view%20menu.jpg)
+![Home page](https://github.com/airavata-courses/PixelGram/blob/main/UX%20design%20prototype/Design%20sketches/Menu_bar.jpg)
+![Home page](https://github.com/airavata-courses/PixelGram/blob/main/UX%20design%20prototype/Design%20sketches/Share-screen.jpg)
+![Home page](https://github.com/airavata-courses/PixelGram/blob/main/UX%20design%20prototype/Design%20sketches/photo_view%20menu.jpg)
 
 
 # The Design Architecture
