@@ -17,12 +17,20 @@ uploading photos, downloading and sharing the images and filtering based on tags
 here is the Adobe XD [Package](https://github.com/airavata-courses/PixelGram/blob/main/UX%20design%20prototype/UX%20design%20Prototype.xd) which you can import and test to understand the control flow.
 
 ![Home page](https://github.com/airavata-courses/PixelGram/blob/main/UX%20design%20prototype/Design%20sketches/SignIn_Page.jpg)
-the user will be having multiple options to log in, either with the PixelGram creds or a 3rd party login method like Google/ IU/ GitHub
+
+The user will be having multiple options to log in, either with the PixelGram creds or a 3rd party login method like Google/ IU/ GitHub
+
 ![Home page](https://github.com/airavata-courses/PixelGram/blob/main/UX%20design%20prototype/Design%20sketches/Home_page.jpg)
 
+
 ![Home page](https://github.com/airavata-courses/PixelGram/blob/main/UX%20design%20prototype/Design%20sketches/Menu_bar.jpg)
+
+
 ![Home page](https://github.com/airavata-courses/PixelGram/blob/main/UX%20design%20prototype/Design%20sketches/Share-screen.jpg)
+
+
 ![Home page](https://github.com/airavata-courses/PixelGram/blob/main/UX%20design%20prototype/Design%20sketches/photo_view%20menu.jpg)
+
 
 
 # The Design Architecture
