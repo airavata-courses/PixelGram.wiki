@@ -34,11 +34,10 @@ The user will be having multiple options to log in, either with the PixelGram cr
 
 
 # The Design Architecture
-* Client Frontend Frameworks: React JS
-* Client Backend Frameworks: SpringBoot (Java 11), Node JS, Express JS
+* Client Frontend Libraries: React JS
+* Client Backend languages: Java/Javascript
 * Microservices built-in languages: Java, Python, C#
-* Containerization Platform: Google Kubernetes Engine
-* Messaging Queue: Apache Kafka
-* Database: MongoDB
-* Cloud/blob storage: Google drive/ Iu storage
-* APIs: REST
+* Containerization Platform: Google Kubernetes Engine/ Docker
+* Messaging protocol: gRPC
+* Database: MySQL
+* Cloud/blob storage: Google drive/ IU storage
