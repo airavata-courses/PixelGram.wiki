@@ -36,8 +36,8 @@ The user will be having multiple options to log in, either with the PixelGram cr
 # The Design Architecture
 * Client Frontend Libraries: React JS
 * Client Backend languages: Java/Javascript
-* Microservices built-in languages: Java, Python, C#
+* Microservices built-in languages: JavaScript, Python, C#
 * Containerization Platform: Google Kubernetes Engine/ Docker
 * Messaging protocol: gRPC
-* Database: MySQL
-* Cloud/blob storage: Google drive/ IU storage
+* Database: PostgreSQL
+* Cloud/blob storage: Google drive
