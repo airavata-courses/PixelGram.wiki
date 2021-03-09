@@ -1,4 +1,4 @@
-Technology Stack
+# Technology Stack
 
 React (JavaScript)
 Flask (Python)
@@ -6,37 +6,38 @@ SQlite DB
 Google drive storage
 RESTful Webservices
 
-Project Installation
+# Project Installation
 
-Dependencies
+## Dependencies
 Make sure you have these dependencies installed in your machine before installing each service.
 
 Node/NPM
 Python 3.8
 GIT CLI
 
-Repository
+## Repository
 $ git clone https://github.com/airavata-courses/scrapbook.git
 $ cd PixelGram
 $ git switch developer
 
-How to run
+# How to run
 Start a service either by going to their respective folders
 
 Manual Installation
 
-pixelgram-ui
+## pixelgram-ui
 
-Port: 3000
+* Port: 3000
 
 $ cd pixelgram-ui
+
 $ npm install
 $ npm start
 
 
-pixelgram-user-service
+## pixelgram-user-service
 
-Port : 5003
+* Port : 5003
 
 $cd pixelgram-user-service
 $ pip install flask
@@ -45,9 +46,9 @@ $ pip install flask_restful
 $ pip install flask_jwt
 $ python ./app.py
 
-Pixelgram Cloud Service:
+## Pixelgram Cloud Service:
 
-Port : 5004
+* Port : 5004
 
 $ cd pixelgram-cloud-service
 $ pip install gdrive
