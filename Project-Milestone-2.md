@@ -85,6 +85,16 @@ $ pip install
 
 $ python ./app.py
 
+## Pixelgram Metadata Service:
+
+* Port : 5006
+
+$ cd pixelgram-metadata-service
+
+$ pip install -r .\requirements.txt
+
+$ python ./app.py
+
 ## Pixelgram Gateway Service:
 
 * Port : 5000
