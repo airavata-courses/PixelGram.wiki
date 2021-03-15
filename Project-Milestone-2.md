@@ -85,6 +85,20 @@ $ pip install
 
 $ python ./app.py
 
+## Pixelgram Gateway Service:
+
+* Port : 5000
+
+$ cd pixelgram-gateway-service
+
+$ npm install express
+
+$ npm install body-parser
+
+$ npm install axios
+
+$ node index.js
+
 
 ## Documentation
 
