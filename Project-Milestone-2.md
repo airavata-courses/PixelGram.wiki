@@ -71,6 +71,21 @@ $ pip install apiclient
 
 $ python ./app.py
 
+## Pixelgram Image Service:
+
+* Port : 5005
+
+$ cd pixelgram-image-service
+
+$ pip install 
+
+$ pip install 
+
+$ pip install 
+
+$ python ./app.py
+
+
 ## Documentation
 
 Wiki
