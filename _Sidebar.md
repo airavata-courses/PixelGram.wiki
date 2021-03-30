@@ -4,7 +4,7 @@
 
 [Milestone 2](https://github.com/airavata-courses/PixelGram/wiki/Project-Milestone-2)
 
-Milestone 3 
+[Milestone 3](https://github.com/airavata-courses/PixelGram/wiki/Project-Milestone-3) 
 
 Milestone 4
 
