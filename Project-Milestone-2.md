@@ -1,16 +1,16 @@
-# Technology Stack
+## Technology Strack
 
-React (JavaScript)
-
+Front end: React (JavaScript)
+Node JS & npm
+Python 3
+Rabbit MQ
 Flask (Python)
-
 SQlite DB
-
+RabbitMQ
 Google drive storage
-
 RESTful Webservices
 
-# Project Installation
+## Project Installation
 
 ## Dependencies
 Make sure you have these dependencies installed in your machine before installing each service.
