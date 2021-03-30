@@ -22,20 +22,20 @@ GIT CLI
 ## Repository
 $ git clone https://github.com/airavata-courses/scrapbook.git
 
-$ cd PixelGram
+$ cd PixelGram/
 
 $ git switch developer
 
 # How to run
 Start a service either by going to their respective folders
 
-Manual Installation
+Manual Installation of each service and front end
 
 ## pixelgram-ui
 
 * Port: 3000
 
-$ cd pixelgram-ui
+$ cd pixelgram-ui/
 
 $ npm install
 
@@ -46,7 +46,8 @@ $ npm start
 
 * Port : 5003
 
-$cd pixelgram-user-service
+$cd pixelgram-user-service/
+
 $ pip install flask
 
 $ pip install flask_cors
@@ -61,7 +62,7 @@ $ python ./app.py
 
 * Port : 5004
 
-$ cd pixelgram-cloud-service
+$ cd pixelgram-cloud-service/
 
 $ pip install gdrive
 
@@ -75,7 +76,7 @@ $ python ./app.py
 
 * Port : 5005
 
-$ cd pixelgram-image-service
+$ cd pixelgram-image-service/
 
 $ pip install 
 
@@ -89,7 +90,7 @@ $ python ./app.py
 
 * Port : 5006
 
-$ cd pixelgram-metadata-service
+$ cd pixelgram-metadata-service/
 
 $ pip install -r .\requirements.txt
 
@@ -99,7 +100,7 @@ $ python ./app.py
 
 * Port : 5000
 
-$ cd pixelgram-gateway-service
+$ cd pixelgram-gateway-service/
 
 $ npm install express
 
@@ -109,10 +110,9 @@ $ npm install axios
 
 $ node index.js
 
+## RabbitMQ setup instructions
 
-## Documentation
 
-Wiki
 
 
 
