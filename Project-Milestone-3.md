@@ -22,21 +22,64 @@ Flow description:
 1. Push commit on Github repo the new code
 2. This will trigger a new  Jenkins build for building new docker images
 3. Jenkins will also check on the test cases written for that image before pushing the image on Docker Hub (part of CI)
-4. Once CI is done, Jenkins continuously deploys the new microservice images from docker Hub on Openshift platform.
+4. Once CI is done, Jenkins continuously deploys the new microservice images from docker Hub on the Openshift platform.
 5. Then Jetstream VM instance is created to provide the resources for the deployed services.
-
-
 
 ## Getting Started
 
 ## Steps to setup Openshift
 
-## Steps to setup Jenkins
+## Steps to setup Jenkins CI/CD:
 
+Jenkins instance is deployed at http://149.165.171.240:8080/
+Username:
+Password:
 
-### Jenkins jobs to build the microservices and front-end of PixelGram Application:
+We have used Jenkins for our CI/CD that is deployed on a VM on the jetstream. 
+We have also set up a GitHub webhook to automatically trigger builds when a push is made to specific branches. 
+Each microservice has its own Jenkinsfile. 
 
-These jobs are triggered on the git commit
+Download Plugins (only for local systems)
+1.	Go to Manage Jenkins
+2.	Click on Manage Plugins
+3.	Search and Install the following plugins from the 'Available' Tab
+	Docker; Nodejs; SSH; Publish over SSH; Git
+4.	Restart Jenkins to apply the installed plugins
+
+Add global configurations
+1.	Go to Manage Jenkins
+2.	Click on Global Configuration Tool
+3.	Add Git installation
+o	Name: Default
+o	Path to Git executable: git
+4.	Add NodeJS installations
+o	Name: node
+o	Leave everything else as default
+5.	Add docker hub credentials by following this link Follow this tutorial to add your Docker credentials to ensure after the image is built, it is pushed to docker hub.
+6.	Create a Job by selecting 'New Item'
+•	Enter Name
+•	Select Pipeline Job
+•	From Build Triggers select GitHub to hook trigger for GITScm polling
+
+Building a pipeline :
+•	Definition: Pipeline script from SCM
+•	SCM: git
+•	Repository URL: https://github.com/airavata-courses/PixelGram
+•	Branches to build: developer
+•	Script path : pixelgram-image-service/jenkinsFile(or any service)
+•	Lightweight checkout: Checked
+•	Save
+
+Below are the steps in our jenkins pipeline script,
+
+Clone repository - getting the repository from github
+Prepare repository - due to our folder structure (with the files being in a sub-directory), we need to process the folders in order to access the files.
+Build repository - installing the dependencies using npm, mvn or pip.
+Test repository - running the unit tests for the services
+Building image - building the docker image using the Dockerfile
+Pushing image - pushing the built image to Docker Hub
+Deleting local image - cleaning up the local image so that dangling images do not consume space
+Deploy on kubernetes - ssh'ing in the kubernetes master node and applying the deployment/service config files to create a pod/service.
 
 [jobs screenshot]
 
