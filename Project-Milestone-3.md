@@ -29,7 +29,9 @@ Flow description:
 ## Steps to setup Jenkins CI/CD:
 
 Jenkins instance is deployed at http://149.165.171.240:8080/
+
 Username:
+
 Password:
 
 We have used Jenkins for our CI/CD that is deployed on a VM on the jetstream. 
@@ -83,12 +85,15 @@ Deploy on kubernetes - ssh'ing in the kubernetes master node and applying the de
 ### achieving Continuous Deployment via jenkins
 
 ## Unit Tests
-Each service has a few unit tests that test whether the service is up and running. We have tried to keep the unit tests simple, yet effective enough to depict an actual deployment scenario. These unit tests can be found in each of the services. The unit tests need to be passes in order for the services to be deployed.
+
+Each service has a few unit tests that test whether the service is up and running. We have tried to keep the unit tests simple, yet effective enough to depict an actual deployment scenario. These unit tests can be found in each of the services. The unit tests need to be passed in order for the services to be deployed.
 
 ## Deployment
  
 ### Steps to create an instance on JetStream
+
 ### Steps to setup Openshift 
+
 ### application deployment
 
 
