@@ -4,9 +4,9 @@ Dockerized all Microservices
 
 Established CI/CD pipeline using Jenkins
 
-Deployed containerized microservices using Kubernetes
+Deployed containerized microservices using OpenShift
 
-Automation Scripts for management of VMs and Deployment of Kubernetes
+Automation Scripts for management of VMs and Deployment of OpenShift
 
 Deployed entire system on vanilla Jetstream VMs
 
@@ -18,17 +18,17 @@ flow steps format
 
 ## Getting Started
 
-## Steps to create VMs on OpenStack
+## Steps to setup Openshift
 
-## Steps to setup Kubernetes
+## Steps to setup Jenkins
 
-## Steps to setup Circle CI
-
-### Circle CI jobs to build the microservices of PixelGram Application:
+### Jenkins jobs to build the microservices and front-end of PixelGram Application:
 
 These jobs are triggered on the git commit
 
-jobs picture
+[jobs screenshot]
+
+## Steps to create an instance on JetStream
 
 
 
