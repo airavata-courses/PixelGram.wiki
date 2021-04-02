@@ -1,6 +1,6 @@
 ## Tasks
 
-Dockerized all Microservices
+Dockerized all Microservices and pushed to docker hub
 
 Established CI/CD pipeline using Jenkins
 
