@@ -26,9 +26,6 @@ Flow description:
 5. Then Jetstream VM instance is created to provide the resources for the deployed services.
 
 ## Getting Started
-
-## Steps to setup Openshift
-
 ## Steps to setup Jenkins CI/CD:
 
 Jenkins instance is deployed at http://149.165.171.240:8080/
@@ -83,7 +80,18 @@ Deploy on kubernetes - ssh'ing in the kubernetes master node and applying the de
 
 [jobs screenshot]
 
-## Steps to create an instance on JetStream
+### achieving Continuous Deployment via jenkins
+
+## Unit Tests
+Each service has a few unit tests that test whether the service is up and running. We have tried to keep the unit tests simple, yet effective enough to depict an actual deployment scenario. These unit tests can be found in each of the services. The unit tests need to be passes in order for the services to be deployed.
+
+## Deployment
+ 
+### Steps to create an instance on JetStream
+### Steps to setup Openshift 
+### application deployment
+
+
 
 
 
