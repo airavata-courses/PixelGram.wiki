@@ -72,13 +72,20 @@ Building a pipeline :
 Below are the steps in our jenkins pipeline script,
 
 Clone repository - getting the repository from github
+
 Prepare repository - due to our folder structure (with the files being in a sub-directory), we need to process the folders in order to access the files.
+
 Build repository - installing the dependencies using npm, mvn or pip.
+
 Test repository - running the unit tests for the services
-Building image - building the docker image using the Dockerfile
-Pushing image - pushing the built image to Docker Hub
+
+Building image - building the docker image using the Dockerfiles for each service
+
+Pushing image - pushing the built images to Docker Hub
+
 Deleting local image - cleaning up the local image so that dangling images do not consume space
-Deploy on kubernetes - ssh'ing in the kubernetes master node and applying the deployment/service config files to create a pod/service.
+
+Deploy on openshift - ssh'ing and applying the deployment/service config files to create a pod which runs the images in dockerhub
 
 [jobs screenshot]
 
