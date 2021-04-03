@@ -38,30 +38,28 @@ We have used Jenkins for our CI/CD that is deployed on a VM on the jetstream.
 We have also set up a GitHub webhook to automatically trigger builds when a push is made to specific branches. 
 Each microservice has its own Jenkinsfile. 
 
-Download Plugins (only for local systems)
+**Download Plugins (only for local systems)**
 1.	Go to Manage Jenkins
 2.	Click on Manage Plugins
 3.	Search and Install the following plugins from the 'Available' Tab
 	Docker; Nodejs; SSH; Publish over SSH; Git
 4.	Restart Jenkins to apply the installed plugins
 
-Add global configurations
+**Add global configurations**
 
 1.	Go to Manage Jenkins -> Click on Global Configuration Tool -> Add Git installation
 
-Name: Default, Path to Git executable: git
+          Name: Default, Path to Git executable: git
 
-4.	Add NodeJS installations
+2.	Add NodeJS installations
 
-Name: node, Leave everything else as default
+          Name: node, Leave everything else as default
 
-5.	Add docker hub credentials by following this link Follow this tutorial to add your Docker credentials to ensure after the image is built, it is pushed to docker hub.
+3.	Add docker hub credentials by following this link Follow this tutorial to add your Docker credentials to ensure after the image is built, it is pushed to docker hub.
 
-6.	Create a Job by selecting 'New Item'
+4.	Create a Job by selecting 'New Item' -> Enter Name -> Select Pipeline Job -> From Build Triggers select GitHub to hook trigger for GITScm polling
 
-Enter Name -> Select Pipeline Job -> From Build Triggers select GitHub to hook trigger for GITScm polling
-
-Building a pipeline :
+**Building a pipeline :**
 
 •	Definition: Pipeline script from SCM
 
@@ -96,6 +94,7 @@ Deleting local image - cleaning up the local image so that dangling images do no
 Deploy on openshift - ssh'ing and applying the deployment/service config files to create a pod which runs the images in dockerhub
 
 [jobs screenshot]
+
 
 ### Achieving Continuous Deployment via jenkins
 
