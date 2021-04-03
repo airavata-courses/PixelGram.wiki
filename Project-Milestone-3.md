@@ -82,7 +82,7 @@ Deploy on kubernetes - ssh'ing in the kubernetes master node and applying the de
 
 [jobs screenshot]
 
-### achieving Continuous Deployment via jenkins
+### Achieving Continuous Deployment via jenkins
 
 ## Unit Tests
 
@@ -94,7 +94,7 @@ Each service has a few unit tests that test whether the service is up and runnin
 
 ### Steps to setup Openshift 
 
-### application deployment
+### Application deployment
 
 
 
