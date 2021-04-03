@@ -49,17 +49,17 @@ Add global configurations
 
 1.	Go to Manage Jenkins -> Click on Global Configuration Tool -> Add Git installation
 
-        Name: Default, Path to Git executable: git
+Name: Default, Path to Git executable: git
 
 4.	Add NodeJS installations
 
-        Name: node, Leave everything else as default
+Name: node, Leave everything else as default
 
 5.	Add docker hub credentials by following this link Follow this tutorial to add your Docker credentials to ensure after the image is built, it is pushed to docker hub.
 
 6.	Create a Job by selecting 'New Item'
 
-        Enter Name -> Select Pipeline Job -> From Build Triggers select GitHub to hook trigger for GITScm polling
+Enter Name -> Select Pipeline Job -> From Build Triggers select GitHub to hook trigger for GITScm polling
 
 Building a pipeline :
 
@@ -77,7 +77,7 @@ Building a pipeline :
 
 •	Save
 
-Below are the steps in our jenkins pipeline script,
+**Below are the steps in our jenkins pipeline script,**
 
 Clone repository - getting the repository from github
 
