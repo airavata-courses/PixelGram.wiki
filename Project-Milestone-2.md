@@ -1,14 +1,30 @@
 ## Technology Strack
 
 Front end: React (JavaScript)
+
 Node JS & npm
+
 Python 3
+
 Rabbit MQ
-Flask (Python)
+
+Flask
+
 SQlite DB
+
 RabbitMQ
-Google drive storage
+
+Google cloud storage
+
 RESTful Webservices
+
+Docker
+
+Jenkins
+
+OpenShift
+
+JetStream VMs
 
 ## Project Installation
 
