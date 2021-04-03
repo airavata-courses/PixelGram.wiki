@@ -46,27 +46,35 @@ Download Plugins (only for local systems)
 4.	Restart Jenkins to apply the installed plugins
 
 Add global configurations
-1.	Go to Manage Jenkins
-2.	Click on Global Configuration Tool
-3.	Add Git installation
-o	Name: Default
-o	Path to Git executable: git
+
+1.	Go to Manage Jenkins -> Click on Global Configuration Tool -> Add Git installation
+
+        Name: Default, Path to Git executable: git
+
 4.	Add NodeJS installations
-o	Name: node
-o	Leave everything else as default
+
+        Name: node, Leave everything else as default
+
 5.	Add docker hub credentials by following this link Follow this tutorial to add your Docker credentials to ensure after the image is built, it is pushed to docker hub.
+
 6.	Create a Job by selecting 'New Item'
-•	Enter Name
-•	Select Pipeline Job
-•	From Build Triggers select GitHub to hook trigger for GITScm polling
+
+        Enter Name -> Select Pipeline Job -> From Build Triggers select GitHub to hook trigger for GITScm polling
 
 Building a pipeline :
+
 •	Definition: Pipeline script from SCM
+
 •	SCM: git
+
 •	Repository URL: https://github.com/airavata-courses/PixelGram
+
 •	Branches to build: developer
+
 •	Script path : pixelgram-image-service/jenkinsFile(or any service)
+
 •	Lightweight checkout: Checked
+
 •	Save
 
 Below are the steps in our jenkins pipeline script,
