@@ -12,8 +12,6 @@ Flask
 
 SQlite DB
 
-RabbitMQ
-
 Google cloud storage
 
 RESTful Webservices
