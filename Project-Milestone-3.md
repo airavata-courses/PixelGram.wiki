@@ -91,24 +91,58 @@ Pushing image - pushing the built images to Docker Hub
 
 Deleting local image - cleaning up the local image so that dangling images do not consume space
 
-Deploy on openshift - ssh'ing and applying the deployment/service config files to create a pod which runs the images in dockerhub
+Deploy on openshift - ssh'ing and applying the deployment/service config files to create a pod that runs the images in docker hub.
 
 [jobs screenshot]
 
-
 ### Achieving Continuous Deployment via jenkins
+
 
 ## Unit Tests
 
 Each service has a few unit tests that test whether the service is up and running. We have tried to keep the unit tests simple, yet effective enough to depict an actual deployment scenario. These unit tests can be found in each of the services. The unit tests need to be passed in order for the services to be deployed.
 
-## Deployment
- 
-### Steps to create an instance on JetStream
+## Kubernetes setup:
 
-### Steps to setup Openshift 
+Each service has its own deployment/service config files that are applied on the Kubernetes master node. 
+The gateway and the UI have external IP (LoadBalancer type service) ports as they should be able to be accessed from outside. 
+Our rationale for making the Gateway externally available is so that applications that are hosted on another cloud service can still use the scrapbook APIs. 
+All the other communication is internal, thus happens via their ClusterIP (internal) ports and will not be available to applications outside the Kubernetes cluster. 
+An example of a Kubernetes config YAML is given ![here](https://github.com/airavata-courses/PixelGram/blob/developer/k8s/descriptors/docker-compose/templates/ui-service.yaml)
 
-### Application deployment
+## Deployment:
+
+The steps to create VMs and configure Kubernetes are given here.
+
+### VM Creation:
+
+we used jetstream GUI to create a VM instance and configured the below parameters,
+cluster name, floating ip, number of nodes, flavor of the VMs and the name of the network.
+Needless to say, we have to install and authenticate the openstack API to work on our local system. 
+Different security groups are created as the Kubernetes Master node requires different ports from the Worker nodes. 
+By default TCP 22 port is open to allow SSHs. To use this script, one has to change the variables mentioned above.
+
+### Kubernetes Cluster Creation
+Using this blog we have created Ansible scripts to set up the Kubernetes cluster. 
+The script uses the node created in the previous section and installs Kubernetes on them. 
+Then it assigns them roles using various security groups. The master node has port 6443 open for the Control Plane to be set up. 
+By configuring the floating IP of the master node, the ansible script configures the Master.
+
+### Application Deployment:
+With the VMs created and Kubernetes set up along with the Master node configured, the last step is to deploy the application on the cloud. For this, we have created a Bash script to automatically apply the Kubernetes configurations on the server. 
+This way, the full process of VM creation, Kubernetes configuration, and application deployment is automated. 
+Below are the steps to deploy the application after the VMs have been created and the Kubernetes cluster configured.
+
+# SSH into the master node of the Kubernetes cluster
+$ git clone https://github.com/airavata-courses/pixelgram.git
+$ cd pixelgram
+$ sudo su
+$ chmod +x deploy.sh
+$ ./deploy.sh
+The production version is currently deployed at http://pixelgram.io/
+
+### Trigger a Production build:
+Make a push to the developer branch and Jenkins will automatically deploy the whole application.
 
 
 
