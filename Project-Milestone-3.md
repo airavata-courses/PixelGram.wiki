@@ -133,12 +133,18 @@ With the VMs created and Kubernetes set up along with the Master node configured
 This way, the full process of VM creation, Kubernetes configuration, and application deployment is automated. 
 Below are the steps to deploy the application after the VMs have been created and the Kubernetes cluster configured.
 
-$ SSH into the master node of the Kubernetes cluster
-$ git clone https://github.com/airavata-courses/pixelgram.git
-$ cd pixelgram
-$ sudo su
-$ chmod +x deploy.sh
-$ ./deploy.sh
+  $ SSH into the master node of the Kubernetes cluster
+
+  $ git clone https://github.com/airavata-courses/pixelgram.git
+
+  $ cd pixelgram
+
+  $ sudo su
+
+  $ chmod +x deploy.sh
+
+  $ ./deploy.sh
+
 The production version is currently deployed at http://pixelgram.io/
 
 ### Trigger a Production build:
