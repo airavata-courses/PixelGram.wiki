@@ -16,7 +16,7 @@ After that, we integrated all microservices to be continuously deployed using Je
 Thus, Jenkins provided continuous deployment by pushing every new git commit into the docker hub (docker registry),
 after which Each new build inside the docker hub will be deployed into the Openshift cloud container & orchestration platform.
 
-![Flow](https://github.com/airavata-courses/PixelGram/blob/developer/Milsestone3_flow.JPG)
+![Flow](https://github.com/airavata-courses/PixelGram/blob/bbaac1598c6f040af23ebbd65e5be505c46eb0be/Milsestone3_flow.JPG)
 
 Flow description:
 1. Push commit on Github repo the new code
@@ -133,7 +133,7 @@ With the VMs created and Kubernetes set up along with the Master node configured
 This way, the full process of VM creation, Kubernetes configuration, and application deployment is automated. 
 Below are the steps to deploy the application after the VMs have been created and the Kubernetes cluster configured.
 
-# SSH into the master node of the Kubernetes cluster
+$ SSH into the master node of the Kubernetes cluster
 $ git clone https://github.com/airavata-courses/pixelgram.git
 $ cd pixelgram
 $ sudo su
