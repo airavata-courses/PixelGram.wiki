@@ -90,6 +90,7 @@ Deleting local image - cleaning up the local image so that dangling images do no
 Deploy on openshift - ssh'ing and applying the deployment/service config files to create a pod that runs the images in docker hub.
 
 ![jobs screenshot](https://github.com/airavata-courses/PixelGram/blob/Sravya-branch/milestone_3_jenkins.jpg)
+![jobs screenshot1](https://github.com/airavata-courses/PixelGram/blob/Sravya-branch/milestone_3jenkins_1.jpg)
 
 ### Achieving Continuous Deployment via jenkins
 
@@ -100,7 +101,7 @@ Each service has a few unit tests that test whether the service is up and runnin
 
 ## Kubernetes setup:
 
-Each service has its own deployment/service config files that are applied on the Kubernetes master node. 
+Each service has its own horizontal pod autoscaler/ingress/deployment/service config files that are applied on the Kubernetes master node. 
 The gateway and the UI have external IP (LoadBalancer type service) ports as they should be able to be accessed from outside. 
 Our rationale for making the Gateway externally available is so that applications that are hosted on another cloud service can still use the scrapbook APIs. 
 All the other communication is internal, thus happens via their ClusterIP (internal) ports and will not be available to applications outside the Kubernetes cluster. 
