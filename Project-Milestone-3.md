@@ -89,7 +89,7 @@ Deleting local image - cleaning up the local image so that dangling images do no
 
 Deploy on openshift - ssh'ing and applying the deployment/service config files to create a pod that runs the images in docker hub.
 
-[jobs screenshot]
+![jobs screenshot](https://github.com/airavata-courses/PixelGram/blob/Sravya-branch/milestone_3_jenkins.jpg)
 
 ### Achieving Continuous Deployment via jenkins
 
