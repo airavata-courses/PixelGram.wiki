@@ -30,10 +30,6 @@ Flow description:
 
 Jenkins instance is deployed at http://149.165.171.240:8080/
 
-Username: pixelgram
-
-Password: Pixelgram@123
-
 We have used Jenkins for our CI/CD that is deployed on a VM on the jetstream. 
 We have also set up a GitHub webhook to automatically trigger builds when a push is made to specific branches. 
 Each microservice has its own Jenkinsfile. 
