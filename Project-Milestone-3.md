@@ -121,7 +121,7 @@ By default TCP 22 port is open to allow SSHs. To use this script, one has to cha
 ### Kubernetes Cluster Creation
 Using this blog we have created Ansible scripts to set up the Kubernetes cluster. 
 The script uses the node created in the previous section and installs Kubernetes on them. 
-Then it assigns them roles using various security groups. The master node has port 6443 open for the Control Plane to be set up. 
+Then it assigns them roles using various security groups. The master node has port 8443 open for the Control Plane to be set up. 
 By configuring the floating IP of the master node, the ansible script configures the Master.
 
 ### Application Deployment:
