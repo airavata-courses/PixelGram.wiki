@@ -104,7 +104,7 @@ Each service has its own deployment/service config files that are applied on the
 The gateway and the UI have external IP (LoadBalancer type service) ports as they should be able to be accessed from outside. 
 Our rationale for making the Gateway externally available is so that applications that are hosted on another cloud service can still use the scrapbook APIs. 
 All the other communication is internal, thus happens via their ClusterIP (internal) ports and will not be available to applications outside the Kubernetes cluster. 
-An example of a Kubernetes config YAML is given [here](https://github.com/airavata-courses/PixelGram/blob/developer/k8s/descriptors/docker-compose/templates/ui-service.yaml)
+An example of a Kubernetes config YAML is given [here](https://github.com/airavata-courses/PixelGram/blob/developer/k8s/kube.yaml)
 
 ## Deployment:
 
