@@ -125,26 +125,10 @@ Then it assigns them roles using various security groups. The master node has po
 By configuring the floating IP of the master node, the ansible script configures the Master.
 
 ### Application Deployment:
-With the VMs created and Kubernetes set up along with the Master node configured, the last step is to deploy the application on the cloud. For this, we have created a Bash script to automatically apply the Kubernetes configurations on the server. 
-This way, the full process of VM creation, Kubernetes configuration, and application deployment is automated. 
-Below are the steps to deploy the application after the VMs have been created and the Kubernetes cluster configured.
-
-  $ SSH into the master node of the Kubernetes cluster
-
-  $ git clone https://github.com/airavata-courses/pixelgram.git
-
-  $ cd pixelgram
-
-  $ sudo su
-
-  $ chmod +x deploy.sh
-
-  $ ./deploy.sh
+Make a push to the developer branch and Jenkins will automatically deploy the whole application.
 
 The production version is currently deployed at http://pixelgram.io/
 
-### Trigger a Production build:
-Make a push to the developer branch and Jenkins will automatically deploy the whole application.
 
 
 
