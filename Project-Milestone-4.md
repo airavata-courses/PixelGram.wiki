@@ -3,14 +3,18 @@
 we have used the JMeter tool to test whether the Load is balanced for all our services.
 when we send a large number of requests to the services, it helps us analyze the service behavior at heavy load.
 we used the ultimate thread group plugin of JMeter to pass high load and generated few graphs to represent various parameters under the load like throughput, latency, response time, etc.
+
 The goal is to understand the number of concurrent users that our application can support, and desired scalability to allow more users to access it.
 
 ### Load variation applied
 A linearly increasing load has been applied to study the performance of the system with increasing load.
+
+The load is applied in such a way that input starts with 5 users initially and ends with 1850 users.
+
 <img src="https://github.com/airavata-courses/PixelGram/blob/developer/Testing-milestone4/Load%20test/cloud-download/jp%40gc%20-%20Ultimate%20Thread%20Group%20-%20LOAD.png" width="1000" height="500" />
 
 ### User service:
-The below graphs have been generated for the above load 
+The below graphs have been generated for the above load.
 
 [1. Throughput vs load, 2. Response latency vs time, 3. Response time vs threads, 4. transactions per sec]
 
