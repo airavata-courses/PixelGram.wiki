@@ -1,4 +1,5 @@
 # Performance testing of PixelGram Application
+
 ## Load Testing
 we have used the JMeter tool to test whether the Load is balanced for all our services.
 when we send a large number of requests to the services, it helps us analyze the service behavior at heavy load.
@@ -42,7 +43,11 @@ The below graphs have been generated for the above load [Throughput vs load, Res
 ### Observations
 
 As the load is gradually increased, the throughput increased and the response latency time has decreased, and the response time also decreased.
-by increasing the replicas of the services, we were able to achieve optimal performance.
+
+By generating more replicas of the services, we were able to achieve optimal performance.
+
+## Spike Testing
+
 
 
 
