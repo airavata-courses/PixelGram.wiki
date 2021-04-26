@@ -39,7 +39,10 @@ The below graphs have been generated for the above load [Throughput vs load, Res
 <img src="https://github.com/airavata-courses/PixelGram/blob/developer/Testing-milestone4/Load%20test/usertoimage/jp%40gc%20-%20Response%20Times%20vs%20Threads.png" width="400" height="400" />
 <img src="https://github.com/airavata-courses/PixelGram/blob/developer/Testing-milestone4/Load%20test/usertoimage/jp%40gc%20-%20Transactions%20per%20Second.png" width="400" height="400" />
 
+### Observations
 
+As the load is gradually increased, the throughput increased and the response latency time has decreased, and the response time also decreased.
+by increasing the replicas of the services, we were able to achieve optimal performance.
 
 
 
