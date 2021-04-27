@@ -46,6 +46,19 @@ As the load is gradually increased, the throughput increased and the response la
 
 By generating more replicas of the services, we were able to achieve optimal performance.
 
+System capability: 
+when users = 500 Ramp-up time =10s loop count =10
+we received an error % of 0%
+<img src="https://github.com/airavata-courses/PixelGram/blob/milestone-4/Testing-milestone4/Load%20test/user%20-simple/Summary%20Report-500.png" width="500" height="500" />
+
+when users = 1000 Ramp-up time =10s loop count =10
+we received an error % of 38.33%
+
+<img src="https://github.com/airavata-courses/PixelGram/blob/milestone-4/Testing-milestone4/Load%20test/user%20-simple/Summary%20Report-1000.png" width="400" height="400" />
+<img src="https://github.com/airavata-courses/PixelGram/blob/milestone-4/Testing-milestone4/Load%20test/user%20-simple/Graph%20Results.png" width="400" height="400" />
+
+thus we determined that our system is able to handle a maximum of around 750 users.
+
 ## Spike Testing
 
 
