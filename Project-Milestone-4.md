@@ -58,6 +58,9 @@ we received an error % of 38.33%
 <img src="https://github.com/airavata-courses/PixelGram/blob/milestone-4/Testing-milestone4/Load%20test/user%20-simple/Graph%20Results.png" width="400" height="400" />
 
 thus we determined that our system is able to handle a maximum of around 750 users.
+we increased the system performance by using 2 replicas, error % reduces to 5.04%.
+
+<img src="https://github.com/airavata-courses/PixelGram/blob/milestone-4/Testing-milestone4/Load%20test/user%20-simple/Summary%20Report-1000%20-%20pods2.png" width="900" height="500" />
 
 ## Spike Testing
 
