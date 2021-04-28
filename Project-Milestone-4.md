@@ -62,6 +62,20 @@ we increased the system performance by using 2 replicas, error % reduces to 5.04
 
 <img src="https://github.com/airavata-courses/PixelGram/blob/milestone-4/Testing-milestone4/Load%20test/user%20-simple/Summary%20Report-1000%20-%20pods2.png" width="900" height="500" />
 
+## Fault Tolerance
+
+The fault tolerance of a system can be checked by analyzing how our system behaves (what services are functioning correctly) when one or more services crashes.
+
+The option that we had was to use Kube-Monkey, which is a tool based on Netflix's Chaos Monkey that randomly crashes a service based on certain selection and scheduling parameters. We explored this option, and even though simple, the tool did not make a lot of sense as it needed a good amount of configuration. A tool is an excellent option for complex architectures with complicated dependencies between microservices. However, since our architecture is simple and the dependencies are easily identifiable, we decided to manually decrease the number of pods of a given service to study the behavior of the system.
+We used the OpenShift scale command along with Postman to test whether the system is available or not when a service is crashed.
+
+To kill a service:
+**$oc scale deploy <deployment_resource_name> --replicas=0**
+
+
+### observations:
+<img src="https://github.com/airavata-courses/PixelGram/blob/milestone-4/Testing-milestone4/Fault%20Tolerance.png" />
+
 ## Spike Testing
 
 
