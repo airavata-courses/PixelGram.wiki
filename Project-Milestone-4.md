@@ -77,6 +77,18 @@ To kill a service:
 <img src="https://github.com/airavata-courses/PixelGram/blob/milestone-4/Testing-milestone4/Fault%20Tolerance.png" />
 
 ## Spike Testing
+Spike Testing is a performance testing type used to test software applications with extreme increments and decrements in load. The main purpose of spike testing is to evaluate the behavior of software applications under sudden increment or decrement in user load and determine recovery time after a spike of user load. It is performed to estimate weaknesses of software applications
+
+We have tested by giving many threads(users) to understand the behaviour of the system under different loads and to check if the application will be able to handle huge number of users all at a single time. By doing this we would be able to resolve if there are any issues that need to be resolved so that it can be deployed properly and handle many users.
+
+Based on the tests conducted, we were able to conclude that our system can easily handle loads of 1000 concurrent user spike with an error rate of less than 0.5% for any of the requests made to the service. The systems capacity can be increased to handle work loads of around 10000 users where the error rate is quite high for a single replica. 
+
+We used ultimate thread group to increase and decrement the load and create a spike that is sudden increase of users upto 2000
+The following is the image of the ultimate thread group
+
+<img src="https://github.com/airavata-courses/PixelGram/blob/Sravya-branch/jp%40gc%20-%20Ultimate%20Thread%20Group.png" width="900" height="500" />
+
+
 
 
 
