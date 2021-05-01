@@ -88,7 +88,11 @@ The following is the image of the ultimate thread group
 
 <img src="https://github.com/airavata-courses/PixelGram/blob/Sravya-branch/jp%40gc%20-%20Ultimate%20Thread%20Group.png" width="900" height="500" />
 
+
+
 We generated few graphs to analyze the behaviour of the system in order to scale it to accommodate high loads that is many users at a single time
+
+
 <img src="https://github.com/airavata-courses/PixelGram/blob/Sravya-branch/jp%40gc%20-%20Active%20Threads%20Over%20Time.png" width="400" height="400" />
 <img src="https://github.com/airavata-courses/PixelGram/blob/Sravya-branch/jp%40gc%20-%20Bytes%20Throughput%20Over%20Time.png" width="400" height="400" />
 <img src="https://github.com/airavata-courses/PixelGram/blob/Sravya-branch/jp%40gc%20-%20Response%20Latencies%20Over%20Time.png" width="400" height="400" />
