@@ -88,6 +88,39 @@ The following is the image of the ultimate thread group
 
 <img src="https://github.com/airavata-courses/PixelGram/blob/Sravya-branch/jp%40gc%20-%20Ultimate%20Thread%20Group.png" width="900" height="500" />
 
+We generated few graphs to analyze the behaviour of the system in order to scale it to accommodate high loads that is many users at a single time
+<img src="https://github.com/airavata-courses/PixelGram/blob/Sravya-branch/jp%40gc%20-%20Active%20Threads%20Over%20Time.png" width="400" height="400" />
+<img src="https://github.com/airavata-courses/PixelGram/blob/Sravya-branch/jp%40gc%20-%20Bytes%20Throughput%20Over%20Time.png" width="400" height="400" />
+<img src="https://github.com/airavata-courses/PixelGram/blob/Sravya-branch/jp%40gc%20-%20Response%20Latencies%20Over%20Time.png" width="400" height="400" />
+<img src="https://github.com/airavata-courses/PixelGram/blob/Sravya-branch/jp%40gc%20-%20Transactions%20per%20Second.png" width="400" height="400" />
+
+### user service :
+
+For user service we started with 300 users then 500 users suddenly increased the load to 1000 users where the error rate is less than 0.1 % till 1000 users and then for 1200 users it increased to 8 % so the user service was able to handle upto 1000 users with error rate 0
+
+<img src="https://github.com/airavata-courses/PixelGram/blob/Sravya-branch/Summary%20Report_300.png" width="400" height="400" />
+<img src="https://github.com/airavata-courses/PixelGram/blob/Sravya-branch/Summary%20Report_500.png" width="400" height="400" />
+<img src="https://github.com/airavata-courses/PixelGram/blob/Sravya-branch/Summary%20Report_1000.png" width="400" height="400" />
+<img src="https://github.com/airavata-courses/PixelGram/blob/Sravya-branch/Summary%20Report%20-%201200%20for%20one%20replica.png" width="400" height="400" />
+
+For user service we have given 5500 users and the error rate was very high for one replica therefore we increased the replicas and drastically the error reduced to 3.06% thus the system can handle more concurrent users with more replicas
+
+<img src="https://github.com/airavata-courses/PixelGram/blob/Sravya-branch/Summary%20Report_5300_pod%201.png" width="400" height="400" />
+<img src="https://github.com/airavata-courses/PixelGram/blob/Sravya-branch/Summary%20Report_5300_%20pod2.png" width="400" height="400" />
+
+### image service 
+The image related functionalities require significant time as they are dependent on external system calls. Hence the error rate for these functionalities are higher. The error rate for 19000 users on single replica is quite high which goes down to 23 % on 2 replicas.
+
+<img src="https://github.com/airavata-courses/PixelGram/blob/Sravya-branch/Summary%20Report.png_1900%20_%20pod%201.png" width="400" height="400" />
+<img src="https://github.com/airavata-courses/PixelGram/blob/Sravya-branch/Summary%20Report_1600_light.png_view.png" width="400" height="400" />
+
+
+
+
+
+
+
+
 
 
 
