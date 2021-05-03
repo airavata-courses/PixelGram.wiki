@@ -10,7 +10,7 @@ Switching between TACC and IU VMs with no disruption of services over Network Fa
 
 Testing the failure scenario
 
-#Summary
+# Summary
 
 1. In order to handle requests in cases when IU JetStream is down, we are re-deploying our application on TACC Cloud. 
 
