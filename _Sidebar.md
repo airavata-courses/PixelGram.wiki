@@ -8,5 +8,5 @@
 
 [Milestone 4](https://github.com/airavata-courses/PixelGram/wiki/Project-Milestone-4)
 
-Milestone 5
+[Milestone 5](https://github.com/airavata-courses/PixelGram/wiki/Milestone-5)
 
