@@ -37,16 +37,14 @@ Command to set the replica of gateway-service to 0 - $kubectl scale --replicas=0
 
 3. Following are some of the important URLs that would be required for the testing:
 
-Cluster 1 (IU):      xxxxxxxxxxx
+Cluster 1 (IU): 129.114.16.226
 
-Cluster 2 (TACC): xxxxxxxxxxx
+Cluster 2 (TACC): 149.165.171.210
 
-SSH Command: ssh centos@<clusterIP>
+SSH Command: ssh centos@<cluster_IP>
 
-Postman Collection: Link
+Front-End IP: http://129.114.16.226:30211/ and http://149.165.171.210:30211/
 
-Front-End IP: xxxxxxxxxxx and xxxxxxxxxxxx
+Gateway IP:   http://129.114.16.226:31462/ and http://149.165.171.210:31462/
 
-Gateway IP:   xxxxxxxxxxxxxx and xxxxxxxxxxx
-
-Jenkins Instance: xxxxxxxxxxxxxxxxxxxxxxxxxxxx
+Jenkins Instance: http://149.165.171.240:8080/
