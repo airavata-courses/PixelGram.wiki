@@ -43,6 +43,8 @@ Cluster 2 (TACC): 149.165.171.210
 
 SSH Command: ssh centos@<cluster_IP>
 
+Postman Collection: [Link](https://github.com/airavata-courses/PixelGram/tree/milestone-4/IU%20TACC%20postman)
+
 Front-End IP: http://129.114.16.226:30211/ and http://149.165.171.210:30211/
 
 Gateway IP:   http://129.114.16.226:31462/ and http://149.165.171.210:31462/
